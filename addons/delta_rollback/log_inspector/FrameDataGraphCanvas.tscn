@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://b0a3r0awsgud0"]
+
+[ext_resource type="Script" uid="uid://dhvrrq1m1jsha" path="res://addons/delta_rollback/log_inspector/FrameDataGraphCanvas.gd" id="1"]
+
+[node name="FrameDataGraphCanvas" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_vertical = 3
+script = ExtResource("1")
+__meta__ = {
+"_edit_use_anchors_": false
+}
