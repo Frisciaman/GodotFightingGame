@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://yp4wvi2hx6x"]
+
+[ext_resource type="Script" uid="uid://5h84cw0e57q3" path="res://demo-fighting/scripts/CameraBuffer.gd" id="1_ah6jt"]
+
+[node name="CameraBuffer" type="SGArea2D"]
+collision_layer = 64
+collision_mask = 0
+script = ExtResource("1_ah6jt")
+
+[node name="SGCollisionShape2D" type="SGCollisionShape2D" parent="."]
